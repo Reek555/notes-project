@@ -1,0 +1,173 @@
+body {
+  background-color: blueviolet;
+  font-family: "Cairo";
+  background-image: url(./hsoub-logo.png);
+  background-position: 95% 17px;
+  background-repeat: no-repeat;
+  background-size: 125px 40px;
+}
+
+
+#notes-list {
+  background-color: gray;
+  height:500px;
+  width: 25%;
+  float: right;
+}
+
+
+
+#white-div  {
+  position: relative;
+  background-color: white;
+  width: 800px;
+  height: 500px;
+  margin: auto; 
+  margin-top: 100px;
+}
+
+
+#preview {
+  box-sizing: border-box;
+  width: 75%;
+  padding: 0px 53px;
+  padding-top: 8px;
+  direction: rtl;
+}
+
+#preview-edit-btn {
+  background-color: #0cb30c;
+  color: white;
+  margin-top: 20px;
+  height: 39px;
+  width: 69px;
+  font-size: 20px;
+  border: 0px;
+  padding: 0%;
+  cursor: pointer;
+  font-family: "Cairo";
+
+
+}
+
+#preview-delete-btn {
+  background-color: #f15656;
+  color: white;
+  margin-top: 20px;
+  height: 39px;
+  width: 69px;
+  font-size: 20px;
+  border: 0px;
+  padding: 0%;
+  margin-right: 10px;
+  cursor: pointer;
+  font-family: "Cairo";
+
+
+}
+
+
+#notes-form {
+  direction: rtl;
+  padding: 0px 53px;
+  padding-top: 8px;
+  box-sizing: border-box;
+  width: 75%
+}
+
+#notes-form-input1 {
+  display: block;
+  width: 85%;
+  height: 37px;
+  resize: none;
+  font-size: large;
+  padding-top: 10px;
+  padding-right: 10px;
+  font-family: "Cairo";
+
+}
+
+#notes-form-input2 {
+  display: block;
+  width: 85%;
+  margin-top: 20px;
+  height: 224px;
+  resize: none;
+  font-size: large;
+  padding-top: 10px;
+  font-family: "Cairo";
+  padding-right: 10px;
+
+}
+
+
+#notes-form-button {
+  background-color: #0cb30c;
+  color: white;
+  margin-top: 20px;
+  height: 39px;
+  width: 69px;
+  font-size: 20px;
+  border: 0px;
+  padding: 0%;
+  cursor: pointer;
+  font-family: "Cairo";
+
+
+}
+
+
+
+
+.note-item {
+  width: 100%; 
+  border-bottom: white solid 2px;
+  list-style: none;
+  text-align: center;
+  padding-top: 6%;
+  padding-bottom: 6%;
+  font-size: larger;
+  color: white
+}
+
+.note-item:hover{
+  cursor: pointer;
+
+
+}
+
+#header {
+
+  text-align: center; 
+  padding-top: 41px;
+
+
+
+}
+
+#add-btn {
+  position: absolute;
+  right: 178px;
+  bottom: 93px;
+  width: 45px;
+  height: 45px;
+  line-height: 28px;
+  background-color: #c82333;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 30px;
+  border: 0;
+  cursor: pointer;
+  color: #fff;
+  outline: 0;
+  z-index: 10;
+  transform: translateY(-50%);
+}
+
+
+.active {
+  background-color: aqua;
+}
+
+
+
